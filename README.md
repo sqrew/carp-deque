@@ -64,6 +64,10 @@ Add this to your project by loading `deque.carp`.
 carp -x test/deque_test.carp
 ```
 
+## Examples
+
+See [examples.md](examples.md) for usage examples.
+
 ## License
 
 MIT
